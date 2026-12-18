@@ -1,0 +1,1 @@
+Hadoop is distributed storage and processing framework
